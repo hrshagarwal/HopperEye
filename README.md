@@ -2,7 +2,7 @@
 
 **Live app: https://hoppereye.vercel.app** (try `/radar` → "● Live camera" on your phone)
 
-A prototype by students of IIT Jammu & MNIT Jaipur.
+A prototype built at IIT Jammu.
 
 Garbage hoppers already reach every door, every day, but they collect waste, not data.
 HopperEye uses the collector's phone and a dash-cam on the hopper to measure
@@ -41,7 +41,18 @@ npm run build      # production build (what Vercel runs)
 Node 18+ is required. Webpack rejects `!` in paths, so keep the project in a folder without `!`.
 
 ## Stack
-Next.js 15 · React 19 · Tailwind CSS 4 · Leaflet / react-leaflet · onnxruntime-web
+- **Web app (`src/`):** Next.js 15 · React 19 · Tailwind CSS 4 · Leaflet / react-leaflet · onnxruntime-web
+- **Route engine (`routing/`):** Python · OSMnx · NetworkX · GeoPandas · Shapely (Dijkstra balanced beats + Chinese-postman tours → `public/geo/`)
+- **ML pipeline (`ml/`):** PyTorch · Ultralytics YOLOv8n · ONNX / ONNX Runtime (`train_heap.py`, `eval_kardhani.py`, `gridscan_benchmark.py`)
+
+## Repository layout
+
+```text
+src/       Next.js Ward Command, Collector, and Dump-Spot Radar UI + browser ONNX inference
+routing/   OSM street-graph beat splitter, Chinese-postman solver, and GeoJSON exporter
+ml/        YOLOv8n training/evaluation, Roboflow dataset downloader, and 3×3 grid-scan benchmark
+public/    Pre-exported ONNX models, OSM GeoJSON layers, and sample test frames
+```
 
 ## Credits
 - Map data © OpenStreetMap contributors (ODbL); tiles from openstreetmap.org

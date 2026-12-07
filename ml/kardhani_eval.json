@@ -1,0 +1,89 @@
+{
+ "run": "heap_v1",
+ "kardhani_images": 11,
+ "image_hits": 10,
+ "mean_coverage": 0.763,
+ "mAP50": 0.831,
+ "mAP50_95": 0.505,
+ "precision": 0.631,
+ "recall": 0.909,
+ "per_image": [
+  {
+   "image": "kd10_road_heap.jpg",
+   "n_boxes": 1,
+   "max_conf": 0.6166842579841614,
+   "gt_coverage": 0.849,
+   "hit": true
+  },
+  {
+   "image": "kd11_park_heap2.jpg",
+   "n_boxes": 1,
+   "max_conf": 0.8357987403869629,
+   "gt_coverage": 0.937,
+   "hit": true
+  },
+  {
+   "image": "kd1_park_heap.jpg",
+   "n_boxes": 1,
+   "max_conf": 0.6646827459335327,
+   "gt_coverage": 0.822,
+   "hit": true
+  },
+  {
+   "image": "kd2_roadside_heap.jpg",
+   "n_boxes": 2,
+   "max_conf": 0.6927241683006287,
+   "gt_coverage": 0.982,
+   "hit": true
+  },
+  {
+   "image": "kd3_cattle.jpg",
+   "n_boxes": 3,
+   "max_conf": 0.4574538767337799,
+   "gt_coverage": 0.794,
+   "hit": true
+  },
+  {
+   "image": "kd4_empty_plot.jpg",
+   "n_boxes": 2,
+   "max_conf": 0.5839255452156067,
+   "gt_coverage": 0.931,
+   "hit": true
+  },
+  {
+   "image": "kd5_roadside_point.jpg",
+   "n_boxes": 0,
+   "max_conf": 0.0,
+   "gt_coverage": 0.0,
+   "hit": false
+  },
+  {
+   "image": "kd6_dog_heap.jpg",
+   "n_boxes": 5,
+   "max_conf": 0.43609416484832764,
+   "gt_coverage": 0.592,
+   "hit": true
+  },
+  {
+   "image": "kd7_buffalo_heap.jpg",
+   "n_boxes": 2,
+   "max_conf": 0.6254050731658936,
+   "gt_coverage": 0.552,
+   "hit": true
+  },
+  {
+   "image": "kd8_vacant_land.jpg",
+   "n_boxes": 1,
+   "max_conf": 0.8292415142059326,
+   "gt_coverage": 0.943,
+   "hit": true
+  },
+  {
+   "image": "kd9_dusk_plot.jpg",
+   "n_boxes": 1,
+   "max_conf": 0.5608698129653931,
+   "gt_coverage": 0.988,
+   "hit": true
+  }
+ ]
+}

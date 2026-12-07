@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# ml datasets & runs
+/ml/data/
+/ml/runs/
+/ml/*.yaml
+/ml/*.pt
+__pycache__/
+*.pyc
